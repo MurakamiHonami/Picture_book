@@ -2,6 +2,7 @@
 ## 絵本のサブスクサービス
 
  - 画面イメージ
+<img width="1285" height="738" alt="スクリーンショット 2026-01-22 122340" src="https://github.com/user-attachments/assets/13b84e89-1eb2-4165-9ca6-f2e85c0184b9" />
 
 
 ### 1. プロジェクトについて
